@@ -4,7 +4,11 @@
 
 ---
 
-🚧 **Code will be released soon. Stay tuned!**
+## Code Availability
+
+The code is not yet available due to institutional deployment and intellectual property considerations. We are exploring this possibility.
+
+For questions about the method or implementation details, please contact Hsin-Ling Hsu at [justin.hsu.1019@gmail.com](mailto:justin.hsu.1019@gmail.com).
 
 ---
 
